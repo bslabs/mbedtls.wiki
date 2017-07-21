@@ -1,5 +1,7 @@
 Results from running mbed TLS programs/test/benchmark on different computers:
 
+| Model | CPU Architecture |
+| --- | --- |
 
 MacBook Pro 15" Late 2013 (i7-4850HQ Haswell), x86_64, macOS 10.12.5:
 
