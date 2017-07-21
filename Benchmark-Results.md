@@ -1,7 +1,7 @@
 Results from running mbed TLS programs/test/benchmark on different computers:
 
-| Model | CPU | MHz | OS | MD5 | RIPEMD160 | SHA-1 | SHA-256 | SHA-512 | ARC4 | 3DES | DES | AES-CBC-128 | AES-CBC-192 | AES-CBC-256 | AES-GCM-128 | AES-GCM-192 | AES-GCM-256 | AES-CCM-128 | AES-CCM-192 | AES-CCM-256
-| --- | --- | --- | --- | ---  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| Model | CPU | MHz | OS | notes | MD5 | RIPEMD160 | SHA-1 | SHA-256 | SHA-512 | ARC4 | 3DES | DES | AES-CBC-128 | AES-CBC-192 | AES-CBC-256 | AES-GCM-128 | AES-GCM-192 | AES-GCM-256 | AES-CCM-128 | AES-CCM-192 | AES-CCM-256
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 
 MacBook Pro 15" Late 2013 (i7-4850HQ Haswell), x86_64, macOS 10.12.5:
 
